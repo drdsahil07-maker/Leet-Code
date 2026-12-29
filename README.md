@@ -18,6 +18,7 @@ all leetcode questions
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0032-longest-valid-parentheses) |
@@ -121,6 +122,7 @@ all leetcode questions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0678-valid-parenthesis-string) |
@@ -211,6 +213,7 @@ all leetcode questions
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0027-remove-element) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/drdsahil07-maker/Leet-Code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2396-strictly-palindromic-number](https://github.com/drdsahil07-maker/Leet-Code/tree/master/2396-strictly-palindromic-number) |
@@ -319,4 +322,8 @@ all leetcode questions
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/drdsahil07-maker/Leet-Code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/drdsahil07-maker/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
